@@ -2,7 +2,7 @@
 # 「Pythonで学ぶ流体力学の数値計算法」正誤表
 
 |  正誤箇所  |   誤  |  正  | 修正日 |
-| ---- | ---- | ---- |
+| ---- | ---- | ---- | ---- |
 |  p.36、下から4行目  |  「cは求めたい状態量（物理量）, qは輸送する速度でした.」  |  「cは求めたい状態量（物理量）qを輸送する速度でした.」  | 2020年11月10日 |
 |  p.100、式(3.28)   |   <img src="https://latex.codecogs.com/gif.latex?\left\{&space;\begin{aligned}&space;&&space;{\delta&space;}_{x}^{b}w={w}_{j}-{w}_{j-1}\\&space;&&space;{\delta&space;}_{x}^{f}w={w}_{j&plus;1}-{w}_{j}&space;\end{aligned}&space;\right."> | <img src="https://latex.codecogs.com/gif.latex?\left\{&space;\begin{aligned}&space;&&space;{\delta&space;}_{x}^{b}w=({w}_{j}-{w}_{j-1})/\Delta&space;x\\&space;&&space;{\delta&space;}_{x}^{f}w=({w}_{j&plus;1}-{w}_{j})/\Delta&space;x&space;\end{aligned}&space;\right."> | 2021年1月6日 |
 | p.109、<img src="https://latex.codecogs.com/gif.latex?{\delta&space;}_{y}^{b},{\delta&space;}_{y}^{f}">オペレータ | <img src="https://latex.codecogs.com/gif.latex?\left\{&space;\begin{aligned}&space;&&space;{\delta&space;}_{y}^{b}w={w}_{j,k}-{w}_{j,k-1}&space;\\&space;&&space;{\delta&space;}_{y}^{f}w={w}_{j,k&plus;1}-{w}_{j,k}&space;\end{aligned}&space;\right."> | <img src="https://latex.codecogs.com/gif.latex?\left\{&space;\begin{aligned}&space;&&space;{\delta&space;}_{y}^{b}w=({w}_{j,k}-{w}_{j,k-1})/\Delta&space;y&space;\\&space;&&space;{\delta&space;}_{y}^{f}w=({w}_{j,k&plus;1}-{w}_{j,k})/\Delta&space;y&space;\end{aligned}&space;\right."> | 2021年1月6日 |
