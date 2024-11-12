@@ -20,5 +20,5 @@
 |  p.127、上から1行目  |   リスト4.1の計算結果として  |  リスト4.2の計算結果として  | 2021年7月20日 |
 |  p.107、式（3.33）から式（3.34）の間の本文  |   式（3.33）から，m→∞のとき<img src="https://latex.codecogs.com/svg.image?\dpi{110}&space;q_j^{(m)}&space;\to&space;q_j^{(n&space;-&space;1)}" title="q_j^{(m)} \to q_j^{(n - 1)}" />となります．  |  削除  | 2021年9月2日 |
 | p.129、式（4.23） | <img src="https://latex.codecogs.com/svg.image?\frac{\partial u }{\partial x} + \frac{\partial u }{\partial y} = 0"> | <img src="https://latex.codecogs.com/svg.image?\frac{\partial u }{\partial x} + \frac{\partial v }{\partial y} = 0"> | 2024年11月12日 |
-| p.175、Rinvの1行2列目 | <img src="https://latex.codecogs.com/svg.image?0.5 * (b2 * uAVE + cAVE)"> | <img src="https://latex.codecogs.com/svg.image?0.5 * (b2 * uAVE + 1/cAVE)"> | 2024年11月12日 |
-| p.176、Rinvの3行2列目 | <img src="https://latex.codecogs.com/svg.image? -0.5 * (b2 * uAVE - cAVE)"> | <img src="https://latex.codecogs.com/svg.image? -0.5 * (b2 * uAVE - 1/cAVE)"> | 2024年11月12日 |
+| p.175、Rinvの1行2列目 | 0.5 * (b2 * uAVE + cAVE) | 0.5 * (b2 * uAVE + 1/cAVE) | 2024年11月12日 |
+| p.176、Rinvの3行2列目 | -0.5 * (b2 * uAVE - cAVE) | -0.5 * (b2 * uAVE - 1/cAVE) | 2024年11月12日 |
